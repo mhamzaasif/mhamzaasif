@@ -14,7 +14,7 @@ I enjoy solving complex engineering problems and turning ambiguous requirements 
 
 ## 🧑‍💻 About Me
 
-* 🚀 **7+ years** building production software
+* 🚀 **6+ years** building production software
 * 🌐 Full-stack web development with **MERN & Next.js**
 * 📱 Cross-platform mobile development with **React Native & Expo**
 * 🏗️ Product architecture, technical POCs & implementation strategy
@@ -91,7 +91,17 @@ The goal isn't just to make something work.
 
 ## 💼 Professional Journey
 
-### 🏢 Mosaik Inc.
+### OTNexus
+**Product Lead**
+
+Working across product, clients, requirements and delivery
+
+* Analyze business requirements and translate them into deliverables
+* Brought 5+ ideas into reality with PoCs
+* Highlight technical risks early and make informed decisions
+* Ensure smooth transition from development environment to client premises
+
+### Mosaik Inc.
 
 **Software Engineer / Product Engineering**
 
@@ -105,23 +115,17 @@ Highlights include:
 * Troubleshot complex production and deployment issues
 * Collaborated across engineering and product requirements
 
-### 🏢 Intech Process Automation
+### Intech Process Automation
 
 **Software Engineer**
 
 Worked on enterprise software solutions and data-driven systems in an industrial automation environment.
 
-### 🏢 Phaedra Solutions
+### Phaedra Solutions
 
 **Software Engineer**
 
 Built web applications and backend services across multiple client projects.
-
-### 🏢 Allzone Technologies
-
-**Software Engineer**
-
-Worked on full-stack software development and application delivery.
 
 ---
 
