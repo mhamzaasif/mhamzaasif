@@ -4,7 +4,7 @@
 
 > **I build, ship, and scale production software — from product idea to deployment.**
 
-I'm a **Full Stack Software Engineer and Product Lead** with **7+ years of experience** building web applications, cross-platform mobile products, backend systems, and production infrastructure.
+I'm a **Full Stack Software Engineer and Product Lead** with **6+ years of experience** building web applications, cross-platform mobile products, backend systems, and production infrastructure.
 
 My core strength is working across the entire product lifecycle — **understanding the problem, designing the solution, building it, deploying it, and making it reliable in production.**
 
